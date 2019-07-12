@@ -11,6 +11,7 @@
 ## https://www.cnblogs.com/pinard/p/10334127.html ##
 ## 强化学习(十五) A3C ##
 
+import utils.session
 import threading
 import tensorflow as tf
 import numpy as np
